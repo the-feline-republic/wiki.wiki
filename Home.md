@@ -13,3 +13,4 @@ Welcome to the wiki! Here you can find resources about The Feline Republic, and 
 [[2021]]<br>
 [[Hortemeow]]<br>
 [[Kit-Cat]]<br>
+[[Kate the Cat]]<br>
