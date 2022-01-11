@@ -1,4 +1,4 @@
-### The Feline Republic Members
+# The Feline Republic Members
 
 |Name|Rank Order|Rank/Job|Status|
 |:-:|:-:|:-:|:-:|
