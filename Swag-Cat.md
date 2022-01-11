@@ -1,4 +1,4 @@
-![Image of Swag Cat, taken in 2022.](https://cdn.discordapp.com/emojis/809138950278086687.png?size=240)<br>
+![Image of Swag Cat, taken in 2022.](https://cdn.discordapp.com/emojis/809138950278086687.png?size=480)<br>
 <sub>▲ An Image of Swag Cat, taken in 2022.
 
 # About the cat and the meme
