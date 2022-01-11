@@ -5,6 +5,7 @@
 Empurror Caknight Felinius the 2nd
 
 ## In the news
+11 January 2021 - There has been multiple cats joining our republic!
 11 January 2021 - [[PirateCat]] has hacked [[the emperor|Empurror-Caknight-Felinius-the-2nd]].
 
 <br>
