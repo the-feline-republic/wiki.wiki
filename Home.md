@@ -5,12 +5,11 @@ Welcome to the wiki! Here you can find resources about The Feline Republic, and 
 [[DotCat]]<br>
 [[The 2021 Cat-Dog War|The-2021-Cat–Dog-War]]<br>
 [[PirateCat]]<br>
-[[Feline Z]]
+[[Feline Z]]<br>
+[[Minso]]<br>
 
 ## Coming Soon
 [[2022]]<br>
 [[2021]]<br>
-[[Minso]]<br>
-[[Purrfura]]<br>
 [[Hortemeow]]<br>
 [[Kit-Cat]]<br>
