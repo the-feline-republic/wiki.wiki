@@ -9,4 +9,4 @@ Empurror Caknight Felinius the 2nd
 
 <br>
 
-<sub>Disclaimer : This server is a joke. Please DO NOT take seriously.</sub>
+<sub>Disclaimer : This wiki, repository, and account is a joke. Please DO NOT take seriously.</sub>
