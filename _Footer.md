@@ -1,7 +1,9 @@
 # The Feline Republic Members
 
-|Name|Rank Order|Rank/Job|Status|
+|Feline ID|Name|Rank/Job|Status|
 |:-:|:-:|:-:|:-:|
-|[Emperor Feline the 1st](https://github.com/the-feline-republic/wiki/wiki/Emperor-Feline-The-1st)|1|Emperor|Deceased|
-|[Empurror Caknight Felinius the 2nd](https://github.com/the-feline-republic/wiki/wiki/Empurror-Caknight-Felinius-the-2nd)|1|Emperor|Living|
-|[PirateCat](https://github.com/the-feline-republic/wiki/wiki/PirateCat)|2|Pirate|Living
+|001|[Emperor Feline the 1st](https://github.com/the-feline-republic/wiki/wiki/Emperor-Feline-The-1st)|Emperor|Deceased|
+|002|[Empurror Caknight Felinius the 2nd](https://github.com/the-feline-republic/wiki/wiki/Empurror-Caknight-Felinius-the-2nd)|Emperor|Living|
+|003|[PirateCat](https://github.com/the-feline-republic/wiki/wiki/PirateCat)|Pirate|Living|
+|004|[DotCat](https://github.com/the-feline-republic/wiki/wiki/DotCat)|Kitty|Living|
+|005|[Feline Z](https://github.com/the-feline-republic/wiki/wiki/Feline-Z)|Soldier|Living
