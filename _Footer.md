@@ -1,6 +1,6 @@
 # The Feline Republic Members
 
-|Feline ID|Name|Rank/Job|Status|
+|Feline ID|Name|Rank/Job/Species|Status|
 |:-:|:-:|:-:|:-:|
 |001|[Emperor Feline the 1st](https://github.com/the-feline-republic/wiki/wiki/Emperor-Feline-The-1st)|Emperor|Deceased|
 |002|[Empurror Caknight Felinius the 2nd](https://github.com/the-feline-republic/wiki/wiki/Empurror-Caknight-Felinius-the-2nd)|Emperor|Living|
@@ -9,6 +9,12 @@
 |005|[Feline Z](https://github.com/the-feline-republic/wiki/wiki/Feline-Z)|Soldier|Living|
 |006|[[Feline X]]|Soldier|Living
 |007|[[Feline Y]]|Soldier|Living
+|008|[[Cat Thumbs Up]]|Kitty|Living
+|009|[[Swag Cat]]|Kitty|Living
+|010|[[Minso]]|Kitty|Living
+|011|[[Purrfura]]|Soldier|Living
+|012|[[Hortemeow]]|Half-Human, Half-Cat|Living
+|013|[[Kit-Cat]]|Kitty|Livin
 
 <br>
 
