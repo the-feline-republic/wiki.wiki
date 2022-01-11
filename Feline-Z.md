@@ -1,0 +1,2 @@
+# About
+Feline Z is a solider which currently resides in the Feline Republic. He leads an army called the Z Army with [[Feline X]] and [[Feline Y]], which he prefers to call X and Y respectively. He is also friends with [[DotCat]].
