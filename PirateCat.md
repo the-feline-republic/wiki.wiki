@@ -1,2 +1,2 @@
 # About
-PirateCat was a friend of [[KnightCat|Empurror-Caknight-Felinius-the-2nd]], which later backstabbed him by hacking his account after his coronation. He has been in multiple adventures, and had defended the Republic multiple times in 2021. <br>As of 9 January 2022, he has been officially executed from the Republic.
+PirateCat was a friend of [[KnightCat|Empurror-Caknight-Felinius-the-2nd]], which later backstabbed him by hacking his account after his coronation. He has been in multiple adventures, and had defended the Republic multiple times in 2021. <br>As of 9 January 2022, he has been officially banished from the Republic.
