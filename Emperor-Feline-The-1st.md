@@ -1,0 +1,2 @@
+# About
+Emperor Feline The 1st is the first emperor of the Feline republic. Born on 29 October 2021, he fought the dogs in the Cat-Dog war in late-2021 with [[PirateCat|PirateCat]] and KnightCat, which later became [[his successor|Emperor-Caknight-Felinius-the-2nd]]. After the war, he has been elected as the Feline Emperor on January 8th, 2022. He got assassinated two days later, on 10 January 2022, by an unnamed dog.
