@@ -11,3 +11,4 @@ The profile picture resembles the following :
 - Black Background : He likes living in the dark.
 - Grey Character : His fur is grey.
 - Yellow Eyes : Cat’s eyes will glow in the dark.
+- Winking face : He’s a friendly person.
