@@ -1,1 +1,1 @@
-Feline Y is one of [[Feline Z]]’s Best friends, which Feline Z usually calls him Y.
+Feline Y is one of [[Feline Z]]’s Best friends, which Feline Z usually calls her Y.
