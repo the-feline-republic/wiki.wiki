@@ -7,4 +7,5 @@ Welcome to the wiki! Here you can find resources about The Feline Republic, and 
 ## Coming Soon
 [[PirateCat|PirateCat]]<br>
 [[2022|2022]]<br>
-[[2021|2021]]
+[[2021|2021]]<br>
+[[The 2021 Cat-Dog War|The-2021-Cat–Dog-War]]
