@@ -14,7 +14,7 @@
 |010|[[Minso]]|Kitty|Living
 |011|[[Purrfura]]|Soldier|Living
 |012|[[Hortemeow]]|Half-Human, Half-Cat|Living
-|013|[[Kit-Cat|Kit–Cat]]|Kitty|Living
+|013|[[Kit-Cat\|Kit–Cat]]|Kitty|Living
 |014|[[Kate the Cat]]|Social Media user|Living
 
 <br>
