@@ -10,3 +10,5 @@ Welcome to the wiki! Here you can find resources about The Feline Republic, and 
 ## Coming Soon
 [[2022]]<br>
 [[2021]]<br>
+[[Cat Thumbs Up]]<br>
+[[Swag Cat]]<br>
