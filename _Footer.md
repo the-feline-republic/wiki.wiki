@@ -7,6 +7,8 @@
 |003|[PirateCat](https://github.com/the-feline-republic/wiki/wiki/PirateCat)|Pirate|Living, executed|
 |004|[DotCat](https://github.com/the-feline-republic/wiki/wiki/DotCat)|Kitty|Living|
 |005|[Feline Z](https://github.com/the-feline-republic/wiki/wiki/Feline-Z)|Soldier|Living|
+|006|[[Feline X]]|Soldier|Living
+|007|[[Feline Y]]|Soldier|Living
 
 <br>
 
