@@ -12,3 +12,5 @@ Welcome to the wiki! Here you can find resources about The Feline Republic, and 
 [[2021]]<br>
 [[Cat Thumbs Up]]<br>
 [[Swag Cat]]<br>
+[[Minso]]<br>
+[[Purrfura]]
