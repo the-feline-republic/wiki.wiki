@@ -1,1 +1,1 @@
-Welcome to the wiki wiki!
+Welcome to the wiki! Here you can find resources about The Feline Republic, and play with yarn balls. 🧶 
