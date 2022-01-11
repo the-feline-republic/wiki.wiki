@@ -7,5 +7,8 @@ Empurror Caknight Felinius the 2nd, also previously known as KnightCat before he
 # Before coronation
 Before his coronation, Empurror Caknight Felinius the 2nd was named KnightCat, which is [[Emperor Feline the 1st|Emperor-Feline-the-1st]]’s knight. He fought in the Cat-Dog war in late 2021, and is also [[PirateCat|PirateCat]]’s best friend.
 
+![KnightCat before coronation](https://cdn.discordapp.com/attachments/756366987474632785/930338698720067634/mieszko-kwatek-artknight.jpg?size=160)<br>
+<sub>▲ KnightCat, before coronation.</sub>
+
 # Coronation
 On coronation day, he was almost named **Emperor Catknight Felinius the 2nd**, but he wanted the word “Catknight” to have no characters that are the same, so the “t” was removed, resulting in Catknight being Caknight. He also wanted to show his feline nationality without “Caknight” being “Catknight”, so he decided to change “Emperor” to “EmPURRor”.
