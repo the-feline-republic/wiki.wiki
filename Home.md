@@ -5,4 +5,6 @@ Welcome to the wiki! Here you can find resources about The Feline Republic, and 
 [[DotCat|DotCat]]
 
 ## Coming Soon
-[[PirateCat|PirateCat]]
+[[PirateCat|PirateCat]]<br>
+[[2022|2022]]<br>
+[[2021|2021]]
