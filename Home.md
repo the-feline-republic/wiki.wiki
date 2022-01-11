@@ -13,4 +13,6 @@ Welcome to the wiki! Here you can find resources about The Feline Republic, and 
 [[Cat Thumbs Up]]<br>
 [[Swag Cat]]<br>
 [[Minso]]<br>
-[[Purrfura]]
+[[Purrfura]]<br>
+[[Hortemeow]]<br>
+[[Kit-Cat]]<br>
