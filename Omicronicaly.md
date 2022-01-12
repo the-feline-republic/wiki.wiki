@@ -2,4 +2,4 @@
 <sub>▲ Image of Omicronicaly, taken in 2021 before he was infected.</sub>
 
 
-Omicronicaly is a cat who has been infected by the Omicron Variant. (WIP)
+Omicronicaly is a cat who has been severely infected by the Omicron Variant. He has pale skin and eyes. He used to work as a spy and a soldier for the Feline Republic, but after he was infected, he resigned.
