@@ -25,6 +25,7 @@
 |022|[[Unnamed]]|Cat Clone|Living
 |023|[[Glitched]]|Cat Clone|Living, body deteriorating
 |024|[[Bewuga]]|Normal Cat|Living
+|025|[[Honey]]|Normal Cat|Living
 
 <br>
 
