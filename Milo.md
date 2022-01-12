@@ -1,4 +1,4 @@
-**Milo may refer to : 
+**Milo may refer to : **
 
 - [[Hope]]'s alternate name
 - [[Luna|Luna-and-Milo]]'s best friend
