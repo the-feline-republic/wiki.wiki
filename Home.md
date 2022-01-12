@@ -13,4 +13,4 @@ Welcome to the wiki! Here you can find resources about The Feline Republic, and 
 ## Coming Soon
 [[Hope]]<br>
 [[Cloudy]]<br>
-[[Greybur]]<br>
+[[Catgrey]]<br>
