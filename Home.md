@@ -11,4 +11,4 @@ Welcome to the wiki! Here you can find resources about The Feline Republic, and 
 [[2022]]<br>
 
 ## Coming Soon
-None… :cat2:
+*A lot!* :cat2:
