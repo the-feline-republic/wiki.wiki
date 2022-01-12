@@ -3,12 +3,15 @@ Welcome to the wiki! Here you can find resources about The Feline Republic, and 
 ## Trending Pages
 [[Empurror Caknight Felinius the 2nd]]<br>
 [[DotCat]]<br>
+[[Swag Cat]]<br>
 [[The 2021 Cat-Dog War|The-2021-Cat–Dog-War]]<br>
 [[PirateCat]]<br>
 [[Feline Z]]<br>
 [[Minso]]<br>
 [[2022]]<br>
 [[Hope]]<br>
+[[Cheeko]]<br>
+[[Honey]]<br>
 
 ## Coming Soon
-A lot! :cat2:
+None at the moment! :cat:
