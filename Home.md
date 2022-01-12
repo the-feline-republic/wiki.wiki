@@ -11,3 +11,4 @@ Welcome to the wiki! Here you can find resources about The Feline Republic, and 
 [[Hope]]<br>
 
 ## Coming Soon
+A lot! :cat2:
