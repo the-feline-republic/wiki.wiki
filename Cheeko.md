@@ -1,0 +1,1 @@
+![Image of Cheeko, taken in 2022.](https://cdn.discordapp.com/emojis/908201299693142036.gif?size=320)
