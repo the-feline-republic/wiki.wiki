@@ -19,7 +19,7 @@
 |015|[[Catson]]|Spy|Living
 |016|[[Hope]]|Normal Cat|Living
 |017|[[Cloudy]]|Normal Cat|Living
-|018|[[Greybur]]|Normal Cat|Living
+|018|[[Catgrey]]|Normal Cat|Living
 
 
 <br>
