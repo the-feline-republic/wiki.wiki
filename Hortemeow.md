@@ -1,4 +1,5 @@
-**Image of Hortemeow is currently removed to protect privacy.**
+**Image of Hortemeow is currently removed to protect privacy.**<br>
+<sub>▲ Image of Hortemeow, taken in 2022.</sub>
 
 # About
 **Information crossed out to protect privacy.**<br>
