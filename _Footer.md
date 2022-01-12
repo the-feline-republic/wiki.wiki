@@ -13,7 +13,6 @@
 |009|[[Swag Cat]]|Kitty|Living
 |010|[[Minso]]|Kitty|Living
 |011|[[Purrfura]]|Soldier|Living
-|012|[[Hortemeow]]|Half-Human, Half-Cat|Living
 |013|[[Kit-Cat\|Kit–Cat]]|Normal Cat|Living
 |014|[[Kate the Cat]]|Social Media user|Living
 |015|[[Catson]]|Spy|Living
@@ -23,7 +22,9 @@
 |019|[[Luna and Milo]]|Normal Cats|Both Living
 |020|[[Captain And Kali]]|Normal Cats|Both Living
 |021|[[Omicronicaly]]|Normal Cat|Living<br>infected by Omicron variant<br>health deteriorating
-
+|022|[[Unnamed]]|Cat Clone|Living
+|023|[[Glitched]]|Cat Clone|Living, body deteriorating
+|024|[[Bewuga]]|Normal Cat|Living
 
 <br>
 
