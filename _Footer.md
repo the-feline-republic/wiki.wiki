@@ -14,10 +14,13 @@
 |010|[[Minso]]|Kitty|Living
 |011|[[Purrfura]]|Soldier|Living
 |012|[[Hortemeow]]|Half-Human, Half-Cat|Living
-|013|[[Kit-Cat\|Kit–Cat]]|Kitty|Living
+|013|[[Kit-Cat\|Kit–Cat]]|Normal Cat|Living
 |014|[[Kate the Cat]]|Social Media user|Living
 |015|[[Catson]]|Spy|Living
-|016|[[Hope]]|Kitty|Living
+|016|[[Hope]]|Stray Cat|Living
+|017|[[Cloudy]]|Normal Cat|Living
+|018|[[Greybur]]|Normal Cat|Living
+
 
 <br>
 
