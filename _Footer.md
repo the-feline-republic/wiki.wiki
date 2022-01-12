@@ -20,6 +20,9 @@
 |016|[[Hope/Milo\|Hope]]|Normal Cat|Living
 |017|[[Cloudy]]|Normal Cat|Living
 |018|[[Catgrey]]|Normal Cat|Living
+|019|[[Luna and Milo]]|Normal Cats|Both Living
+|020|[[Captain And Kali]]|Normal Cats|Both Living
+|021|[[Omicronicaly]]|Normal Cat|Living, infected by Omicron variant, health deteriorating
 
 
 <br>
