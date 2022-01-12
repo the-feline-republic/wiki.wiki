@@ -7,10 +7,7 @@ Welcome to the wiki! Here you can find resources about The Feline Republic, and 
 [[PirateCat]]<br>
 [[Feline Z]]<br>
 [[Minso]]<br>
-[[Hortemeow]]<br>
 [[2022]]<br>
+[[Hope]]<br>
 
 ## Coming Soon
-[[Hope]]<br>
-[[Cloudy]]<br>
-[[Catgrey]]<br>
