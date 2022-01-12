@@ -1,4 +1,4 @@
-![Animated image of Bewuga gently moving a human leg, taken in 2021.](https://c.tenor.com/YzwPJ_PVJOsAAAAC/cat-poor.gif)<br>
+**[Animated image of Bewuga gently moving a human leg, taken in 2021.](https://c.tenor.com/YzwPJ_PVJOsAAAAC/cat-poor.gif)** (Image not showing up, please click the link)<br>
 <sub>▲ Animated image of Bewuga gently moving a human leg, taken in 2021.</sub>
 
 
