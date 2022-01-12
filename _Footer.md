@@ -17,7 +17,7 @@
 |013|[[Kit-Cat\|Kit–Cat]]|Normal Cat|Living
 |014|[[Kate the Cat]]|Social Media user|Living
 |015|[[Catson]]|Spy|Living
-|016|[[Hope]]/Milo|Normal Cat|Living
+|016|[[Hope/Milo|Hope]]|Normal Cat|Living
 |017|[[Cloudy]]|Normal Cat|Living
 |018|[[Catgrey]]|Normal Cat|Living
 
