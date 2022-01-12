@@ -1,0 +1,1 @@
+![Image of Unnamed, taken in 2022.](https://raw.githubusercontent.com/the-feline-republic/files/main/wiki/unnamed.png?size=200)
