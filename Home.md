@@ -11,4 +11,6 @@ Welcome to the wiki! Here you can find resources about The Feline Republic, and 
 [[2022]]<br>
 
 ## Coming Soon
-*A lot!* :cat2:
+[[Hope]]<br>
+[[Cloudy]]<br>
+[[Greybur]]<br>
