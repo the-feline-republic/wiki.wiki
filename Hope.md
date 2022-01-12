@@ -2,7 +2,7 @@
 <sub>▲ An Image of Hope, taken at night in 2022.</sub>
 
 # About
-Hope, also known by her alternate name Milo, is a stray cat who likes to stay outside an unnamed residential building in the Republic.
+Hope, also known by her alternate name Milo, is a stray domestic short-haired tabby cat who likes to stay outside an unnamed residential building in the Republic.
 
 # Behavior
 She likes sleeping on the grass in the parking lot because it is cozy with cool breezes of wind at night. (see image) She sometimes likes to stay under a car, but will run away immediately when the car starts. She also likes eating fried tuna.
