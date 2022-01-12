@@ -2,4 +2,4 @@
 <sub>▲ Image of Omicronicaly, taken in 2021 before he was infected.</sub>
 
 
-Omicronicaly is a cat who has been infected by the Omicron Variant.
+Omicronicaly is a cat who has been infected by the Omicron Variant. (WIP)
