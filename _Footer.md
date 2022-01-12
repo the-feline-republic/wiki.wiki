@@ -22,7 +22,7 @@
 |018|[[Catgrey]]|Normal Cat|Living
 |019|[[Luna and Milo]]|Normal Cats|Both Living
 |020|[[Captain And Kali]]|Normal Cats|Both Living
-|021|[[Omicronicaly]]|Normal Cat|Living, infected by Omicron variant, health deteriorating
+|021|[[Omicronicaly]]|Normal Cat|Living<br>infected by Omicron variant<be>health deteriorating
 
 
 <br>
