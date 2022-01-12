@@ -27,6 +27,8 @@
 |023|[[Glitched]]|Cat Clone|Living<br>body deteriorating
 |024|[[Bewuga]]|Normal Cat|Living
 |025|[[Honey]]|Normal Cat|Living
+|026|[[Cheeko]]|Normal Cat|Living
+|027|[[Cheeko 2]]|Normal Cat|Living
 
 <br>
 
