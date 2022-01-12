@@ -38,4 +38,4 @@
 [[2021]]
 
 # Admin Tools
-[[Wiki Plans|ADMINS-Wiki-Plans]]
+[[Wiki Plans|ADMINS:Wiki-Plans]]
