@@ -14,4 +14,4 @@ Welcome to the wiki! Here you can find resources about The Feline Republic, and 
 [[Honey]]<br>
 
 ## Coming Soon
-None at the moment! :cat:
+None at the moment! :smile_cat:
