@@ -7,7 +7,8 @@
 - Finish the pages of Felines 020-027.
 
 ### 12 January 2021
+- Finish the pages of Felines 016-027.
+- Remove [[Hortemeow]]’s image, as it violates other’s privacy.
 
-
-
-(WIP)
+### 11 January 2021
+- Finish the pages of Felines 001-016.
