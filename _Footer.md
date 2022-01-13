@@ -29,6 +29,11 @@
 |025|[[Honey]]|Normal Cat|Living
 |026|[[Cheeko]]|Normal Cat|Living
 |027|[[Cheeko 2]]|Normal Cat|Living
+|028|[[River]]|Normal Cat|Living
+|029|[[Urwa]]|Normal Cat|Living
+|030|[[ [030] ]]|Normal Cat|Living
+|031|[[ [031] ]]|Normal Cat|Living
+|032|[[ [032] ]]|Normal Cat|Living
 
 <br>
 
