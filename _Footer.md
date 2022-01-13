@@ -34,6 +34,7 @@
 |030|[[ [030] ]]|Normal Cat|Living
 |031|[[ [031] ]]|Normal Cat|Living
 |032|[[ [032] ]]|Normal Cat|Living
+|033|[[ [033] ]]|Normal Cat|Living
 
 <br>
 
