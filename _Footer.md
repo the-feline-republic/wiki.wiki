@@ -13,7 +13,7 @@
 |009|[[Swag Cat]]|Kitty|Living
 |010|[[Minso]]|Kitty|Living
 |011|[[Purrfura]]|Soldier|Living
-|012|[[Hortemeow]]|Half-Human, Half-Cat|Living
+|012|[[Hortemeow]] **(WIP)**|Half-Human, Half-Cat|Living
 |013|[[Kit-Cat\|Kit–Cat]]|Normal Cat|Living
 |014|[[Kate the Cat]]|Social Media user|Living
 |015|[[Catson]]|Spy|Living
@@ -45,14 +45,14 @@
 # Wiki Plans for January 2021
 
 ### January 2021
-- Add a new image to [[Hortemeow]]’s page.
+- Add a new image to [[Hortemeow]]’s page. ✓ 
 
 ### 13 January 2021
-- Finish the pages of Felines 020-027.
+- Finish the pages of Felines 020-027. ✓ 
 
 ### 12 January 2021
-- Finish the pages of Felines 016-027. **✓**
-- Remove [[Hortemeow]]’s image, as it violates other’s privacy. **✓**
+- Finish the pages of Felines 016-027. ✓ 
+- Remove [[Hortemeow]]’s image, as it violates other’s privacy. ✓ 
 
 ### 11 January 2021
-- Finish the pages of Felines 001-016. **✓**
+- Finish the pages of Felines 001-016. ✓ 
