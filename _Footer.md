@@ -9,11 +9,11 @@
 |005|[Feline Z](https://github.com/the-feline-republic/wiki/wiki/Feline-Z)|Soldier|Living|
 |006|[[Feline X]]|Soldier|Living
 |007|[[Feline Y]]|Soldier|Living
-|008|[[Cat Thumbs Up]]|Kitty|Living
-|009|[[Swag Cat]]|Kitty|Living
-|010|[[Minso]]|Kitty|Living
+|008|[[Cat Thumbs Up]]|Normal Cat|Living
+|009|[[Swag Cat]]|Normal Cat|Living
+|010|[[Minso]]|Normal Cat|Living
 |011|[[Purrfura]]|Soldier|Living
-|012|[[Hortemeow]] **(WIP)**|Half-Human, Half-Cat|Living
+|012|[[Hortemeow]] **(WIP)**|Normal Cat|Living
 |013|[[Kit-Cat\|Kit–Cat]]|Normal Cat|Living
 |014|[[Kate the Cat]]|Social Media user|Living
 |015|[[Catson]]|Spy|Living
