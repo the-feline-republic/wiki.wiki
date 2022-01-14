@@ -1,0 +1,1 @@
+On 13 January [[2022]], [[Empurror Caknight Felinius the 2nd]] have visited a (rare) legitimate Nitro giveaway server called Yug Ahuja’s server. His majesty has checked the server, and tried some of the bots there. It was one of his favorite servers, and he decided to stay there.
