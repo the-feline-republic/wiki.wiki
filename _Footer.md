@@ -35,7 +35,7 @@
 |031|[[ [031] ]]|Normal Cat|Living
 |032|[[ [032] ]]|Normal Cat|Living
 |033|[[ [033] ]]|Normal Cat|Living
-|034|[[ [Purrfura’s Grandfather] ]]|Soldier|Deceased
+|034|[[Khrabryy]]|Soldier|Deceased
 |035|[[Candy]]|Works for Santa|Living
 
 <br>
