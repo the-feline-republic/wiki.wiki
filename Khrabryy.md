@@ -1,0 +1,2 @@
+![Image of Khrabryy arresting two dogs, taken in 1943.](https://media.discordapp.net/attachments/930420446279643186/931169482070691880/Soviet-Cat-Soldier-Arrest-Dog-Enemy-Illustration-Classic-Wall-Stickers-Canvas-Painting-Vintage-Poster-Home-Bar.png)<br>
+<sub>▲ Image of Khrabryy arresting two dogs, taken in 1943.</sub>
