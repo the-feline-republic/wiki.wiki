@@ -1,7 +1,7 @@
 # The Feline Republic
 
 ## Our Feline Emperor
-![Empurror DotCat Felinius the 3rd](https://cdn.discordapp.com/avatars/929972234393624576/1f6723f62a92a01a2ff0306fe774ba90.png?size=240)
+[![Empurror DotCat Felinius the 3rd](https://cdn.discordapp.com/avatars/929972234393624576/1f6723f62a92a01a2ff0306fe774ba90.png?size=240)](Emperor DotCat Felinius the 3rd)
 Emperor DotCat Felinius the 3rd
 
 ## In the news
