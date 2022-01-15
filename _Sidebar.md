@@ -5,7 +5,7 @@
 Emperor DotCat Felinius the 3rd
 
 ## In the news
-15 January 2022 - [[Emperor DotCat Felinius the 3rd]] has been elected as the next Emperor.
+15 January 2022 - [[Empurror DotCat Felinius the 3rd]] has been elected as the next Emperor.
 14 January 2022 - [[The emperor|Empurror-Caknight-Felinius-the-2nd]] has been assassinated by an [[unnamed dog|Assassinator Dog]].<br>
 12 January 2022 - There has been multiple cats joining our republic!<br>
 11 January 2022 - There has been multiple cats joining our republic!<br>
