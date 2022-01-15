@@ -1,8 +1,7 @@
 # The Feline Republic
 
 ## Our Feline Emperor
-[![Empurror Caknight Felinius the 2nd](https://cdn.discordapp.com/avatars/929984446021636167/988a4799a987f69cee9c8f058355389b.png?size=160)<br>](https://github.com/the-feline-republic/wiki/wiki/Empurror-Caknight-Felinius-the-2nd)
-Empurror Caknight Felinius the 2nd
+**IN THE PROCESS OF ELECTING**
 
 ## In the news
 14 January 2021 - [[The emperor|Empurror-Caknight-Felinius-the-2nd]] has been assassinated by an [[unnamed dog|Assassinator Dog]].<br>
