@@ -1,1 +1,1 @@
-<script>window.location.replace("google.com")</script>
+*Did you mean : [[Emperor DotCat Felinius the 3rd]]?*
