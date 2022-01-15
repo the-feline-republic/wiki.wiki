@@ -1,7 +1,7 @@
 (WIP)
 
 # About
-DotCat, also previously known as DotKitty, is a kitty residing in the Feline Republic. He is a soldier and has lead the cats in a few wars.
+Empurror DotCat Felinius the 3rd, also previously known as DotCat and DotKitty, is the third and current emperor of the Feline Republic.
 
 # Identity
 DotCat’s face has never been revealed, though he has a profile picture in Discord :
