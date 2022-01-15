@@ -1,3 +1,5 @@
+(WIP)
+
 # About
 DotCat, also previously known as DotKitty, is a kitty residing in the Feline Republic. He is a soldier and has lead the cats in a few wars.
 
