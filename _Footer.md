@@ -37,6 +37,13 @@
 |033|[[ [033] ]]|Normal Cat|Living
 |034|[[Khrabryy]] **(WIP)**|Soldier|Deceased
 |035|[[Candy]]|Works for Santa|Living
+|036|[[Beluga]]|Normal Cat|Living
+|037|[[Lilly]]|Normal Cat|Living
+|038|[[Fluffy]]|Normal Cat|Living
+|039|[[Bloom]]|Normal Cat|Living
+|040|[[Richard]]|Normal Cat|Living
+|041|[[Hecker]]|Hecker|Hecker
+
 
 <br>
 
