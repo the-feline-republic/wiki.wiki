@@ -53,17 +53,5 @@
 [[2021]]<br>
 [[Empurror Caknight Felinius the 2nd in his visit to Yug Ahuja’s server]]<br>
 
-# Wiki Plans for January 2021
-
-### January 2021
-- Add a new image to [[Hortemeow]]’s page. ✓ 
-
-### 13 January 2021
-- Finish the pages of Felines 020-027. ✓ 
-
-### 12 January 2021
-- Finish the pages of Felines 016-027. ✓ 
-- Remove [[Hortemeow]]’s image, as it violates other’s privacy. ✓ 
-
-### 11 January 2021
-- Finish the pages of Felines 001-016. ✓ 
+# Wiki Plans
+Finish all the cat pages 
