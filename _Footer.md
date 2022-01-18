@@ -29,7 +29,7 @@
 |025|[[Honey]]|Normal Cat|Living
 |026|[[Cheeko]]|Normal Cat|Living
 |027|[[Cheeko 2]]|Normal Cat|Living
-|028|[[Khrabryy]] **(WIP)**|Soldier|Deceased
+|028|[[Khrabryy]]|Soldier|Deceased
 
 
 <br>
@@ -41,4 +41,4 @@
 [[Empurror Caknight Felinius the 2nd in his visit to Yug Ahuja’s server]]<br>
 
 # Wiki Plans
-- Finish the pages : [[Khrabryy]]
+- Create pages for events in history of the republic.
