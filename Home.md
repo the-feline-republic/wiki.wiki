@@ -1,7 +1,8 @@
 <hr>
 
-### HELP SUPPORT THIS WIKI BY STARRING IT AT THE TOP OF THE PAGE
-### BREAKING NEWS : [[READ NOW|breaking-news-:-2nd-emperor-still-alive-but-infected]]
+**Help support this wiki by starring it at the very top of this page.** <br>
+**BREAKING NEWS : [[READ NOW|breaking-news-:-2nd-emperor-still-alive-but-infected]]**
+
 <hr>
 <br>
 
