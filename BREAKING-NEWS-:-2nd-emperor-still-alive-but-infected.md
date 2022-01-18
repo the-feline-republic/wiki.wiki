@@ -1,0 +1,1 @@
+The [[2nd emperor|Empurror-Caknight-Felinius-the-2nd]] is actually alive, but infected by [[a virus|Dog Virus 2022]], created by the dogs. He attacked the [[3rd emperor|Empurror-DotCat-Felinius-the-3rd]], and stole money from other people. The 3rd emperor has expelled him from the republic, but no one knows what he’ll do next.
