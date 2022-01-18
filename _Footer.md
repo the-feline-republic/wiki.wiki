@@ -41,4 +41,4 @@
 [[Empurror Caknight Felinius the 2nd in his visit to Yug Ahuja’s server]]<br>
 
 # Wiki Plans
-- Create pages for events in history of the republic.
+- Create pages for specific news.
