@@ -1,0 +1,1 @@
+Assassinator Dog is a dog who killed many cats, including the [[first emperor|Emperor Feline the 1st]]. He also brought the [[second emperor|Empurror Caknight Felinius the 2nd]] and infected him with [[a virus|Dog Virus 2022]].
