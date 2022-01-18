@@ -39,3 +39,6 @@
 [[2022]]<br>
 [[2021]]<br>
 [[Empurror Caknight Felinius the 2nd in his visit to Yug Ahuja’s server]]<br>
+
+# Wiki Plans
+- More Wiki Improvements! :smile_cat:
