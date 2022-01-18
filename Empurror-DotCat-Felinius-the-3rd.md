@@ -5,7 +5,7 @@ Empurror DotCat Felinius the 3rd, also previously known as DotCat and DotKitty, 
 ![Empurror DotCat](https://cdn.discordapp.com/avatars/929972234393624576/1f6723f62a92a01a2ff0306fe774ba90.png?size=160)<br>
 <sub>▲ Empurror DotCat</sub>
 
-![Sorry, image unavailable.](https://cdn.discordapp.com/avatars/929972234393624576/804abb08aa9fced9f214334902e2820a.png?size=160)<br>
+*[Sorry, image unavailable.]*<br>
 <sub>▲ Empurror DotCat’s Old Discord Profile Picture.</sub>
 
 The profile picture resembles the following :
