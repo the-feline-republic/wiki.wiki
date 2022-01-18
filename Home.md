@@ -1,3 +1,10 @@
+<hr>
+
+### HELP SUPPORT THIS WIKI BY STARRING IT AT THE TOP OF THE PAGE
+### BREAKING NEWS : [[READ NOW|breaking-news-:-2nd-emperor-still-alive-but-infected]]
+<hr>
+<br>
+
 Welcome to the wiki! Here you can find resources about The Feline Republic, and play with yarn balls. 🧶 
 
 ## Trending Pages
