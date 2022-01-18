@@ -29,20 +29,7 @@
 |025|[[Honey]]|Normal Cat|Living
 |026|[[Cheeko]]|Normal Cat|Living
 |027|[[Cheeko 2]]|Normal Cat|Living
-|028|[[River]]|Normal Cat|Living
-|029|[[Urwa]]|Normal Cat|Living
-|030|[[ [030] ]]|Normal Cat|Living
-|031|[[ [031] ]]|Normal Cat|Living
-|032|[[ [032] ]]|Normal Cat|Living
-|033|[[ [033] ]]|Normal Cat|Living
-|034|[[Khrabryy]] **(WIP)**|Soldier|Deceased
-|035|[[Candy]]|Works for Santa|Living
-|036|[[Beluga]]|Normal Cat|Living
-|037|[[Lilly]]|Normal Cat|Living
-|038|[[Fluffy]]|Normal Cat|Living
-|039|[[Bloom]]|Normal Cat|Living
-|040|[[Richard]]|Normal Cat|Living
-|041|[[Hecker]]|Hecker|Hecker
+|028|[[Khrabryy]] **(WIP)**|Soldier|Deceased
 
 
 <br>
