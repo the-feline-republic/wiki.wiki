@@ -1,1 +1,1 @@
-*Did you mean : [[Empurror Caknight Felinius the 2nd]]?*
+&10551; [[Empurror Caknight Felinius the 2nd]]
