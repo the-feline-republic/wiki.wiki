@@ -30,7 +30,7 @@
 |026|[[Cheeko]]|Normal Cat|Living
 |027|[[Cheeko 2]]|Normal Cat|Living
 |028|[[Khrabryy]]|Soldier|Deceased
-
+|029|[[Meow Feline]]|Republic Mascot|Living
 
 <br>
 
