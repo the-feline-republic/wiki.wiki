@@ -41,4 +41,4 @@
 [[Empurror Caknight Felinius the 2nd in his visit to Yug Ahuja’s server]]<br>
 
 # Wiki Plans
-- Finish the pages : [[Hortemeow]]/[[Khrabryy]]
+- Finish the pages : [[Hortemeow]] / [[Khrabryy]]
