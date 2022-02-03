@@ -14,4 +14,4 @@ Empurror DotCat Felinius the 3rd
 
 <br>
 
-<sub>Disclaimer : This wiki, repository, and account is a joke. Please DO NOT take seriously.</sub>
+<sub>Disclaimer : This wiki, repository, and account is a joke. Please DO NOT take seriously. <br> We apologize if any images has been taken without permission. If you spot any, please report that by [creating an issue.](https://github.com/the-feline-republic/wiki/issues/new)</sub>
