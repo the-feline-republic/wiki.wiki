@@ -31,6 +31,10 @@
 |027|[[Cheeko 2]]|Normal Cat|Living
 |028|[[Khrabryy]]|Soldier|Deceased
 |029|[[Meow Feline]]|Republic Mascot|Living
+|030|[[Lilly\|Lilly,-Fluzzy,-Bloom,-Richard]]|Normal Cat|Living
+|031|[[Fluzzy\|Lilly,-Fluzzy,-Bloom,-Richard]]|Normal Cat|Living
+|032|[[Bloom\|Lilly,-Fluzzy,-Bloom,-Richard]]|Normal Cat|Living
+|033|[[Richard\|Lilly,-Fluzzy,-Bloom,-Richard]]|Normal Cat|Living
 
 <br>
 
