@@ -35,6 +35,7 @@
 <br>
 
 # History
+[[Making a Peace Treaty with the Baloney Canine Town]]<br>
 [[The Cat-Dog War|The-2021-Cat–Dog-War]]<br>
 [[2022]]<br>
 [[2021]]<br>
