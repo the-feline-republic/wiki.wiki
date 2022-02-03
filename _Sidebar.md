@@ -2,7 +2,7 @@
 
 ## Our Feline Emperor
 [![Empurror DotCat Felinius the 3rd](https://cdn.discordapp.com/avatars/929972234393624576/1f6723f62a92a01a2ff0306fe774ba90.png?size=240)](https://github.com/the-feline-republic/wiki/wiki/Empurror-DotCat-Felinius-the-3rd)<br>
-Emperor DotCat Felinius the 3rd
+Empurror DotCat Felinius the 3rd
 
 ## In the news
 18 January 2022 - [[The 2nd Emperor|Empurror-Caknight-Felinius-the-2nd]] is [[still alive|breaking-news-:-2nd-emperor-still-alive-but-infected]].<br>
