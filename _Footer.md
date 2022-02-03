@@ -3,7 +3,7 @@
 |Feline ID|Name|Rank/Job/Species|Status|
 |:-:|:-:|:-:|:-:|
 |001|[Emperor Feline the 1st](https://github.com/the-feline-republic/wiki/wiki/Emperor-Feline-The-1st)|Emperor|Deceased|
-|002|[Empurror Caknight Felinius the 2nd](https://github.com/the-feline-republic/wiki/wiki/Empurror-Caknight-Felinius-the-2nd)|Emperor|Deceased|
+|002|[Empurror Caknight Felinius the 2nd](https://github.com/the-feline-republic/wiki/wiki/Empurror-Caknight-Felinius-the-2nd)|Emperor|Living<br>Infected by |
 |003|[PirateCat](https://github.com/the-feline-republic/wiki/wiki/PirateCat)|Pirate|Living, banished|
 |004|[[Empurror DotCat Felinius the 3rd]]|Kitty|Living|
 |005|[Feline Z](https://github.com/the-feline-republic/wiki/wiki/Feline-Z)|Soldier|Living|
