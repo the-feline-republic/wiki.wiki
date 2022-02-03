@@ -22,5 +22,5 @@ Welcome to the wiki! Here you can find resources about The Feline Republic, and 
 [[Honey]]<br>
 
 ## Coming Soon
-[[Hecker]]
+[[Hecker]]<br>
 [[King Edward the 1st]]
