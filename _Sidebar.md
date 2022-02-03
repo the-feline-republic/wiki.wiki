@@ -6,6 +6,7 @@ Empurror DotCat Felinius the 3rd
 
 ## In the news
 18 January 2022 - [[The 2nd Emperor|Empurror-Caknight-Felinius-the-2nd]] is [[still alive|breaking-news-:-2nd-emperor-still-alive-but-infected]].<br>
+17 January 2022 - [[A peace treaty|Making a Peace Treaty with the Baloney Canine Town]] has been made with the [[Baloney Canine Town]].<br>
 15 January 2022 - [[Empurror DotCat Felinius the 3rd]] has been elected as the next Emperor.<br>
 14 January 2022 - [[The emperor|Empurror-Caknight-Felinius-the-2nd]] has been assassinated by an [[unnamed dog|Assassinator Dog]].<br>
 12 January 2022 - There has been multiple cats joining our republic!<br>
