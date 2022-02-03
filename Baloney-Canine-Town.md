@@ -1,0 +1,1 @@
+The Baloney Canine Town is a town where the cats made [[a peace treaty|Making a Peace Treaty with the Baloney Canine Town]] has been made with on [17 January](https://en.wikipedia.org/wiki/January_17) [[2022]].
