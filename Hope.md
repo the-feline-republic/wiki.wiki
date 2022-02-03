@@ -6,3 +6,6 @@ Hope, also known by her alternate name Milo, is a stray domestic short-haired ca
 
 # Behavior
 She likes sleeping on the grass in the parking lot because it is cozy with cool breezes of wind at night. (see image) She sometimes likes to stay under a car, but will run away immediately when the car starts. She also likes eating fried tuna.
+
+# Food
+She likes eating fish, especially tuna, but she doesn’t like tamarind, and tends to stay away from it.
