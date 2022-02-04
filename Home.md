@@ -1,6 +1,6 @@
 <pre>
-<h3><b>Help support this wiki by starring it at the very top of this page. <br>
-BREAKING NEWS : <a href="https://github.com/the-feline-republic/wiki/wiki/BREAKING-NEWS-%3A-2nd-emperor-still-alive-but-infected">READ NOW</a></b></h3>
+<b>Help support this wiki by starring it at the very top of this page. <br>
+BREAKING NEWS : <a href="https://github.com/the-feline-republic/wiki/wiki/BREAKING-NEWS-%3A-2nd-emperor-still-alive-but-infected">READ NOW</a></b>
 </pre>
 <br>
 
