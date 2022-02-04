@@ -37,6 +37,7 @@
 |033|[[Richard\|Lilly,-Fluzzy,-Bloom,-Richard]]|Normal Cat|Living
 |034|[[Hecker]]|Hecker|Living
 |035|[[Bee]]|Normal Cat|Deceased
+|036|[[King Edward the 1st]]|Emperor/King|Deceased
 
 <br>
 
