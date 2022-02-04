@@ -1,7 +1,9 @@
-<pre>
-<b>Help support this wiki by starring it at the very top of this page. <br>
-BREAKING NEWS : <a href="https://github.com/the-feline-republic/wiki/wiki/BREAKING-NEWS-%3A-2nd-emperor-still-alive-but-infected">READ NOW</a></b>
-</pre>
+<hr>
+
+**Help support this wiki by starring it at the very top of this page.** <br>
+**BREAKING NEWS : [[READ NOW|breaking-news-:-2nd-emperor-still-alive-but-infected]]**
+
+<hr>
 <br>
 
 Welcome to the wiki! Here you can find resources about The Feline Republic, and play with yarn balls. 🧶 
