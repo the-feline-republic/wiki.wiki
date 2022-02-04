@@ -1,9 +1,8 @@
-```
-Our hearts go out to Bee’s owner and their family in Bee’s passing on 4 February 2022.
-May he rest in peace.
+> Our hearts go out to Bee’s owner and their family in Bee’s passing on 4 February 2022.<br>
+> May he rest in peace.<br>
+> <br>
+> \- The Feline Republic, Larry Studios
 
-- The Feline Republic, Larry Studios
-```
 
 # About
 Bee is a cat which fur has 3 colors: white, black and cream. He was born on 19 March 2019, and died on 4 February 2022.
