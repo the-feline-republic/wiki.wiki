@@ -35,6 +35,8 @@
 |031|[[Fluzzy\|Lilly,-Fluzzy,-Bloom,-Richard]]|Normal Cat|Living
 |032|[[Bloom\|Lilly,-Fluzzy,-Bloom,-Richard]]|Normal Cat|Living
 |033|[[Richard\|Lilly,-Fluzzy,-Bloom,-Richard]]|Normal Cat|Living
+|034|[[Hecker]]|Hecker|Living
+|035|[[Bee]]|Normal Cat|Deceased
 
 <br>
 
