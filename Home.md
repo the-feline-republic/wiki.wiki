@@ -6,7 +6,7 @@ Welcome to the wiki! Here you can find resources about The Feline Republic, and 
 
 ## Trending Pages
 **[[Bee the Cat Memorial|Bee]]** <br>
-[[Empurror Caknight Felinius the 2nd]]<br>
+[[Empurror DotCat Felinius the 3rd]]<br>
 [[DotCat]]<br>
 [[Swag Cat]]<br>
 [[The 2021 Cat-Dog War|The-2021-Cat–Dog-War]]<br>
