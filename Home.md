@@ -4,7 +4,7 @@
 > BREAKING NEWS : [[READ NOW|breaking-news-:-2nd-emperor-still-alive-but-infected]]
 <br>
 
-Welcome to the wiki! Here you can find resources about The Feline Republic, and play with yarn balls. 🧶 
+Welcome to the wiki! Here you can find resources about The Feline Republic, and play with yarn balls. :yarn:
 
 ## Trending Pages
 [[Empurror Caknight Felinius the 2nd]]<br>
