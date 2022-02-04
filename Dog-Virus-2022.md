@@ -5,7 +5,7 @@ The Dog Virus 2022 is a virus created by the dogs to infect many cats, including
 ### Mild
 - Coughing
 - Sneezing
-- Fever
+- Up to 40°C (104°F) Fever
 - Not eating food
 
 ### Severe
@@ -14,6 +14,7 @@ The Dog Virus 2022 is a virus created by the dogs to infect many cats, including
 - Disrespecting the emperor
 - Severe body pain
 - Severe tail pain
+- Up to 100°C (212°F) Fever
 - Death
 
 # Infecting [[the 2nd emperor|Empurror-Caknight-Felinius-the-2nd]]
