@@ -5,6 +5,7 @@
 Welcome to the wiki! Here you can find resources about The Feline Republic, and play with yarn balls. :yarn:
 
 ## Trending Pages
+**[[Bee the Cat Memorial|Bee]]** <br>
 [[Empurror Caknight Felinius the 2nd]]<br>
 [[DotCat]]<br>
 [[Swag Cat]]<br>
