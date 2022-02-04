@@ -1,7 +1,5 @@
 > **Help support this wiki by starring it at the very top of this page.** <br>
 > Bee the Cat Memorial : [[Click Here|Bee]] <br>
-> <br>
-> BREAKING NEWS : [[READ NOW|breaking-news-:-2nd-emperor-still-alive-but-infected]]
 <br>
 
 Welcome to the wiki! Here you can find resources about The Feline Republic, and play with yarn balls. :yarn:
