@@ -38,6 +38,7 @@
 |034|[[Hecker]]|Hecker|Living
 |035|[[Bee]]|Normal Cat|Deceased
 |036|[[King Edward the 1st]]|Emperor/King|Deceased
+|037|[[Samsee]]|Normal Cat|Living
 
 <br>
 
