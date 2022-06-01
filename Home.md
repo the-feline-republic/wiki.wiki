@@ -1,11 +1,11 @@
 > **Help support this wiki by starring it at the very top of this page.** <br>
-> Bee the Cat Memorial : [[Click Here|Bee]] <br>
 <br>
 
 Welcome to the wiki! Here you can find resources about The Feline Republic, and play with yarn balls. :yarn:
 
 ## Trending Pages
-**[[Bee the Cat Memorial|Bee]]** <br>
+[[Hope]]<br>
+[[Bee]]<br>
 [[Empurror DotCat Felinius the 3rd]]<br>
 [[DotCat]]<br>
 [[Swag Cat]]<br>
@@ -14,7 +14,6 @@ Welcome to the wiki! Here you can find resources about The Feline Republic, and 
 [[Feline Z]]<br>
 [[Minso]]<br>
 [[2022]]<br>
-[[Hope]]<br>
 [[Cheeko]]<br>
 [[Honey]]<br>
 
