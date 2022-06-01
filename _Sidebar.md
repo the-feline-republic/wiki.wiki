@@ -5,6 +5,7 @@
 Empurror DotCat Felinius the 3rd
 
 ## In the news
+1 June 2022 - More data about [[Hope]] is added.<br>
 4 February 2022 - Today, [[Bee]] passed away.<br>
 18 January 2022 - [[The 2nd Emperor|Empurror-Caknight-Felinius-the-2nd]] is [[still alive|breaking-news-:-2nd-emperor-still-alive-but-infected]].<br>
 17 January 2022 - [[A peace treaty|Making a Peace Treaty with the Baloney Canine Town]] has been made with the [[Baloney Canine Town]].<br>
