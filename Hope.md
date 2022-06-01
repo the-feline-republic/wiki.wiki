@@ -5,6 +5,7 @@
 Hope, also known by her alternate names Milo and Barbie, is a stray domestic short-haired cat who likes to stay outside an unnamed residential building in the Republic.
 
 # Behavior
-She likes sleeping on the grass in the parking lot because it is cozy with cool breezes of wind at night. (see image) She sometimes likes to stay under a car, but will run away immediately when the car starts. She dislikes rain, and will find shelter when it starts raining.
+She likes sleeping on the grass in the parking lot because it is cozy with cool breezes of wind at night. (see image) She sometimes likes to stay under a car, but will run away immediately when the car starts. She dislikes rain, and will find shelter when it starts raining. She also likes to sit on signboards.
+
 # Food
 She likes eating fish, especially fried tuna and fish snacks, but she doesn’t like tamarind, and tends to stay away from it.
