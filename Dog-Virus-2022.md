@@ -12,6 +12,7 @@ The Dog Virus 2022 is a virus created by the dogs to infect many cats, including
 - Changing sides to the Dogs
 - Harming other cats
 - Disrespecting the emperor
+- Emperor will go crazy if infected
 - Severe body pain
 - Severe tail pain
 - Up to 100°C (212°F) Fever
