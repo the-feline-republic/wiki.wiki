@@ -5,7 +5,7 @@
 |001|[Emperor Feline the 1st](https://github.com/the-feline-republic/wiki/wiki/Emperor-Feline-The-1st)|Emperor|Deceased|
 |002|[Empurror Caknight Felinius the 2nd](https://github.com/the-feline-republic/wiki/wiki/Empurror-Caknight-Felinius-the-2nd)|Emperor|Living<br>Infected by [[Dog Virus 2022]]<br>Banished|
 |003|[PirateCat](https://github.com/the-feline-republic/wiki/wiki/PirateCat)|Pirate|Living, banished|
-|004|[[Empurror DotCat Felinius the 3rd]]|Emperor|Living|
+|004|[[Empurror DotCat Felinius the 3rd]]<br>[[DotCat]]|Emperor|Living|
 |005|[Feline Z](https://github.com/the-feline-republic/wiki/wiki/Feline-Z)|Soldier|Living|
 |006|[[Feline X]]|Soldier|Living
 |007|[[Feline Y]]|Soldier|Living
