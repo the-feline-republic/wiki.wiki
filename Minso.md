@@ -2,4 +2,4 @@
 <sub>▲ Image of Minso, taken in 2022.</sub>
 
 # About
-Minso is a Black and White cat who likes to stay in her bowl. She has thin white whiskers, and a black body. It’s also really cute!
+Minso is a Black and White cat who likes to stay in her bowl. She has thin white whiskers, and a black body. She's also really cute!
