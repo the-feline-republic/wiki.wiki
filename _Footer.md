@@ -13,7 +13,7 @@
 |009|[[Swag Cat]]|Normal Cat|Living
 |010|[[Minso]]|Normal Cat|Living
 |011|[[Purrfura]]|Soldier|Living
-|012|[[Hortemeow]]|Normal Cat|Living
+|012|[[Hortemeow]]|Normal Cat|Living<br>Banished
 |013|[[Kit-Cat\|Kit–Cat]]|Normal Cat|Living
 |014|[[Kate the Cat]]|Social Media user|Living
 |015|[[Catson]]|Spy|Living
