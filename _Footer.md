@@ -38,7 +38,7 @@
 |034|[[Hecker]]|Hecker|Living
 |035|[[Bee]]|Normal Cat|Deceased
 |036|[[King Edward the 1st]]|Emperor/King|Deceased
-|037|[[Samsee]]|Normal Cat|Living
+|037|[[Samsee]]|Normal Cat|Deceased<br>Ran over by a car
 |038|[[Kung Fu]]|Normal Cat|Living
 
 <br>
