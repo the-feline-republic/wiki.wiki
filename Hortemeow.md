@@ -2,4 +2,5 @@
 <sub>▲ Image of Hortemeow, taken in 2022.</sub>
 
 # About
-Hortemeow is a cat who is usually down, though can smile at happy/funny moments. Sometimes, he can be furious.
+Hortemeow is a cat who is usually down, though can smile at happy/funny moments. Sometimes, he can be furious.<br>
+He is exiled from the republic due to unknown reasons.
